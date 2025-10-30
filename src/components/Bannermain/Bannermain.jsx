@@ -1,5 +1,5 @@
 import React,{useEffect} from 'react'
-import "./BannerMain.scss"
+import "./Bannermain.scss"
 
 import Carousel from 'react-bootstrap/Carousel';
 import image   from "../../assets/img/image.png"
